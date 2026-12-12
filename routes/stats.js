@@ -11,21 +11,21 @@ const {
   buildRacePoints,
 } = require('../utils/f1api')
 
-const STATIC = path.join(__dirname, '..', 'data', 'stats-2026.json')
-
 router.get('/', async (req, res) => {
   try {
+    const season = parseInt(req.query.season) || 2026
+    const STATIC = path.join(__dirname, '..', 'data', `stats-${season}.json`)
     if (fs.existsSync(STATIC)) {
       return res.json(JSON.parse(fs.readFileSync(STATIC, 'utf8')))
     }
 
     const [drivers, schedule] = await Promise.all([
-      fetchDriverStandings(),
-      fetchSchedule(),
+      fetchDriverStandings(season),
+      fetchSchedule(season),
     ])
     const [constructors, allResults] = await Promise.all([
-      fetchConstructorStandings(drivers),
-      fetchAllResults(schedule),
+      fetchConstructorStandings(drivers, season),
+      fetchAllResults(schedule, season),
     ])
 
     const { racePoints, completedRaces } = buildRacePoints(allResults, schedule)
@@ -37,7 +37,7 @@ router.get('/', async (req, res) => {
 
     let lastRace = lastRaceBase
     if (lastRaceBase) {
-      const results = await fetchRaceResults(lastRaceBase.round, lastRaceBase.name)
+      const results = await fetchRaceResults(lastRaceBase.round, lastRaceBase.name, season)
       const podium  = results.slice(0, 3).map(r => ({
         pos:  r.pos,
         name: r.driver_name,

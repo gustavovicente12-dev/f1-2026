@@ -4,8 +4,9 @@ const { fetchDriverStandings, fetchConstructorStandings } = require('../utils/f1
 
 router.get('/', async (req, res) => {
   try {
-    const drivers = await fetchDriverStandings()
-    res.json(await fetchConstructorStandings(drivers))
+    const season = parseInt(req.query.season) || 2026
+    const drivers = await fetchDriverStandings(season)
+    res.json(await fetchConstructorStandings(drivers, season))
   } catch (e) {
     res.status(500).json({ error: e.message })
   }

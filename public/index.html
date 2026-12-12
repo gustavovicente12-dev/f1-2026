@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>F1 2026 — Dashboard</title>
+  <title>F1 Dashboard</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -16,7 +16,10 @@
         <div class="logo" onclick="renderTab('resumen')" style="cursor:pointer">
           <img src="/img/f1-logo.svg" alt="Formula 1" class="logo-f1-img">
           <div class="logo-text">
-            <span class="logo-year">2026</span>
+            <div class="season-selector" id="season-selector">
+              <button class="season-btn active" data-season="2026">2026</button>
+              <button class="season-btn" data-season="2027">2027</button>
+            </div>
             <span class="logo-sub">DASHBOARD</span>
           </div>
         </div>
@@ -83,7 +86,7 @@
   <main class="main" id="main">
     <div class="loading-state">
       <div class="spinner"></div>
-      <p>Cargando temporada 2026…</p>
+      <p id="loading-msg">Cargando temporada…</p>
     </div>
   </main>
 

@@ -199,8 +199,8 @@ function fmtDob(dob) {
   return `${d}-${m}-${y}`
 }
 
-async function fetchDriverStandings() {
-  const json = await apiFetch('/2026/driverStandings.json')
+async function fetchDriverStandings(season = 2026) {
+  const json = await apiFetch(`/${season}/driverStandings.json`)
   const list = json.MRData.StandingsTable.StandingsLists[0]?.DriverStandings || []
   return list.map(e => ({
     pos:    +e.position,
@@ -220,8 +220,8 @@ async function fetchDriverStandings() {
 
 // ── Constructor standings ─────────────────────────────────────────
 
-async function fetchConstructorStandings(drivers) {
-  const json = await apiFetch('/2026/constructorStandings.json')
+async function fetchConstructorStandings(drivers, season = 2026) {
+  const json = await apiFetch(`/${season}/constructorStandings.json`)
   const list = json.MRData.StandingsTable.StandingsLists[0]?.ConstructorStandings || []
   return list.map(e => {
     const team = normTeam(e.Constructor.name)
@@ -241,10 +241,10 @@ async function fetchConstructorStandings(drivers) {
 
 // ── Calendar ──────────────────────────────────────────────────────
 
-async function fetchSchedule() {
+async function fetchSchedule(season = 2026) {
   const [schedJson, resultsJson] = await Promise.all([
-    apiFetch('/2026.json'),
-    apiFetch('/2026/results.json?limit=500'),
+    apiFetch(`/${season}.json`),
+    apiFetch(`/${season}/results.json?limit=500`),
   ])
   const races   = schedJson.MRData.RaceTable.Races || []
   const results = resultsJson.MRData.RaceTable.Races || []
@@ -288,9 +288,9 @@ async function fetchSchedule() {
 
 // ── Race results (single round) ───────────────────────────────────
 
-async function fetchRaceResults(round, raceName) {
+async function fetchRaceResults(round, raceName, season = 2026) {
   try {
-    const json = await apiFetch(`/2026/${round}/results.json`)
+    const json = await apiFetch(`/${season}/${round}/results.json`)
     const race = json.MRData.RaceTable.Races[0]
     if (!race) return []
     return (race.Results || []).map(r => ({
@@ -311,9 +311,9 @@ async function fetchRaceResults(round, raceName) {
 
 // ── Sprint results (single round) ────────────────────────────────
 
-async function fetchSprintResults(round, raceName) {
+async function fetchSprintResults(round, raceName, season = 2026) {
   try {
-    const json = await apiFetch(`/2026/${round}/sprint.json`)
+    const json = await apiFetch(`/${season}/${round}/sprint.json`)
     const race = json.MRData.RaceTable.Races[0]
     if (!race) return []
     return (race.SprintResults || []).map(r => ({
@@ -349,13 +349,13 @@ async function runBatched(items, fn, batchSize = 4, delayMs = 250) {
 
 // ── All completed results (race + sprint) ─────────────────────────
 
-async function fetchAllResults(schedule) {
+async function fetchAllResults(schedule, season = 2026) {
   const done    = (schedule || []).filter(r => r.status === 'done')
   const sprints = done.filter(r => r.has_sprint)
 
   // Batches de 4 con 250ms entre batches para no gatillar rate-limit de Cloudflare
-  const raceArrays   = await runBatched(done,    r => fetchRaceResults(r.round, r.name))
-  const sprintArrays = await runBatched(sprints, r => fetchSprintResults(r.round, r.name))
+  const raceArrays   = await runBatched(done,    r => fetchRaceResults(r.round, r.name, season))
+  const sprintArrays = await runBatched(sprints, r => fetchSprintResults(r.round, r.name, season))
 
   return [...raceArrays, ...sprintArrays].flat()
 }

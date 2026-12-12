@@ -4,24 +4,23 @@ const path    = require('path')
 const fs      = require('fs')
 const { apiFetch, fetchSchedule, normTeam, runBatched } = require('../utils/f1api')
 
-const STATIC = path.join(__dirname, '..', 'data', 'qualifying-2026.json')
-
 router.get('/', async (req, res) => {
   try {
-    // Servir desde JSON estático si existe (temporada completada)
+    const season = parseInt(req.query.season) || 2026
+    const STATIC = path.join(__dirname, '..', 'data', `qualifying-${season}.json`)
     if (fs.existsSync(STATIC)) {
       return res.json(JSON.parse(fs.readFileSync(STATIC, 'utf8')))
     }
 
-    const schedule = await fetchSchedule()
+    const schedule = await fetchSchedule(season)
     const done = schedule.filter(r => r.status === 'done' || r.status === 'next')
 
     const sessions = await runBatched(done, async r => {
       let qualJson = null
       let sprintJson = null
       try {
-        qualJson = await apiFetch(`/2026/${r.round}/qualifying.json`)
-        if (r.has_sprint) sprintJson = await apiFetch(`/2026/${r.round}/sprint.json`)
+        qualJson = await apiFetch(`/${season}/${r.round}/qualifying.json`)
+        if (r.has_sprint) sprintJson = await apiFetch(`/${season}/${r.round}/sprint.json`)
       } catch { /* ignorar errores individuales */ }
 
       const qualRace = qualJson?.MRData?.RaceTable?.Races?.[0]

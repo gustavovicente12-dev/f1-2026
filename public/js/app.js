@@ -77,6 +77,7 @@ const RACE_PENALTIES = {
 
 let appData = {}
 let currentTab = 'resumen'
+let currentSeason = 2026
 let chartMode = 'per-race'
 let _lastFetch = Date.now()
 
@@ -101,15 +102,16 @@ async function fetchWithRetry(url, fallback, attempts = 4) {
 }
 
 async function fetchAll() {
+  const s = currentSeason
   const [stats, drivers, constructors, calendar, results, news, history, qualifying, highlights, declarations, postracing] = await Promise.all([
-    fetchWithRetry('/api/stats', {}),
-    fetchWithRetry('/api/drivers', []),
-    fetchWithRetry('/api/constructors', []),
-    fetchWithRetry('/api/calendar', []),
-    fetchWithRetry('/api/results', []),
+    fetchWithRetry(`/api/stats?season=${s}`, {}),
+    fetchWithRetry(`/api/drivers?season=${s}`, []),
+    fetchWithRetry(`/api/constructors?season=${s}`, []),
+    fetchWithRetry(`/api/calendar?season=${s}`, []),
+    fetchWithRetry(`/api/results?season=${s}`, []),
     fetchWithRetry('/api/news', []),
     fetchWithRetry('/api/history', []),
-    fetchWithRetry('/api/qualifying', []),
+    fetchWithRetry(`/api/qualifying?season=${s}`, []),
     fetchWithRetry('/api/highlights', []),
     fetchWithRetry('/api/declarations', []),
     fetchWithRetry('/api/postracing', []),
@@ -233,10 +235,40 @@ function setupTabs() {
   })
 }
 
+function setupSeasonSelector() {
+  document.getElementById('season-selector').addEventListener('click', async e => {
+    const btn = e.target.closest('.season-btn')
+    if (!btn || +btn.dataset.season === currentSeason) return
+    currentSeason = +btn.dataset.season
+    document.querySelectorAll('.season-btn').forEach(b =>
+      b.classList.toggle('active', +b.dataset.season === currentSeason)
+    )
+    document.getElementById('main').innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Cargando temporada ${currentSeason}…</p></div>`
+    await fetchAll()
+    _lastFetch = Date.now()
+    renderHeaderInfo()
+    renderTab(currentTab)
+  })
+}
+
+// ── Empty state para temporada sin datos ──────────────────────────
+
+function emptySeasonHtml(season) {
+  return `
+    <div style="text-align:center;padding:80px 20px">
+      <div style="font-size:48px;margin-bottom:16px">🏎️</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;color:var(--red)">TEMPORADA ${season}</div>
+      <div style="color:var(--muted);font-size:15px;margin-top:8px">El calendario aún no fue publicado.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:4px">Volvé a consultar en enero ${season}.</div>
+    </div>
+  `
+}
+
 // ── RESUMEN ────────────────────────────────────────────────────────
 
 function renderResumen() {
   const { stats } = appData
+  if (!stats?.leader && currentSeason !== 2026) { set(emptySeasonHtml(currentSeason)); return }
   const { leader, topTeam, nextRace, lastRace, top5Drivers } = stats || {}
 
   const heroCards = `
@@ -329,7 +361,7 @@ function renderResultados(activeRace, activeType) {
   const showNext  = nextRace && nextRace.date_str <= today
   const sidebarRaces = showNext ? [...doneRaces, nextRace] : doneRaces
 
-  if (!sidebarRaces.length) { set('<p style="color:var(--muted);padding:40px">Sin carreras disputadas.</p>'); return }
+  if (!sidebarRaces.length) { set(currentSeason !== 2026 ? emptySeasonHtml(currentSeason) : '<p style="color:var(--muted);padding:40px">Sin carreras disputadas.</p>'); return }
 
   const race      = sidebarRaces.find(r => r.name === activeRace) || doneRaces[doneRaces.length - 1] || sidebarRaces[sidebarRaces.length - 1]
   const isPending = race.status === 'next'
@@ -411,7 +443,7 @@ function renderResultados(activeRace, activeType) {
 
   set(`
     <div class="section-title">RESULTADOS</div>
-    <div class="section-sub">Carreras disputadas — Temporada 2026</div>
+    <div class="section-sub">Carreras disputadas — Temporada ${currentSeason}</div>
     <div class="qual-layout">
       <div class="qual-sidebar">${sidebarItems}</div>
       <div class="qual-main">
@@ -439,7 +471,7 @@ function renderResultados(activeRace, activeType) {
 function renderClasificaciones(activeRound, activeType) {
   const sessions = appData.qualifying || []
   if (!sessions.length) {
-    set(`<div class="section-title">CLASIFICACIONES</div><p style="color:var(--muted);text-align:center;margin-top:40px">No hay datos de clasificación disponibles aún.</p>`)
+    set(currentSeason !== 2026 ? emptySeasonHtml(currentSeason) : `<div class="section-title">CLASIFICACIONES</div><p style="color:var(--muted);text-align:center;margin-top:40px">No hay datos de clasificación disponibles aún.</p>`)
     return
   }
 
@@ -546,7 +578,7 @@ function renderClasificaciones(activeRound, activeType) {
 
   set(`
     <div class="section-title">CLASIFICACIONES</div>
-    <div class="section-sub">Grilla de largada — Temporada 2026</div>
+    <div class="section-sub">Grilla de largada — Temporada ${currentSeason}</div>
     <div class="qual-layout">
       <div class="qual-sidebar">${sidebarItems}</div>
       <div class="qual-main">
@@ -617,7 +649,7 @@ function renderPilotos() {
 
   set(`
     <div class="section-title">PILOTOS</div>
-    <div class="section-sub">Campeonato de Pilotos 2026 — ${drivers.length} pilotos</div>
+    <div class="section-sub">Campeonato de Pilotos ${currentSeason} — ${drivers.length} pilotos</div>
     <div class="drivers-layout">
       <table class="standings-table">
         <thead>
@@ -663,7 +695,7 @@ function renderConstructores() {
 
   set(`
     <div class="section-title">CONSTRUCTORES</div>
-    <div class="section-sub">Campeonato de Constructores 2026 — ${cons.length} equipos</div>
+    <div class="section-sub">Campeonato de Constructores ${currentSeason} — ${cons.length} equipos</div>
     <div class="constructor-list">${rows}</div>
   `)
 }
@@ -903,7 +935,7 @@ function renderNoticias() {
 
   set(`
     <div class="section-title">NOTICIAS</div>
-    <div class="section-sub">Últimas novedades de la parrilla — Temporada 2026</div>
+    <div class="section-sub">Últimas novedades de la parrilla — Temporada ${currentSeason}</div>
     <div class="news-grid">${cards}</div>
   `)
 }
@@ -1013,7 +1045,7 @@ function renderDeclaraciones() {
 
   set(`
     <div class="section-title">DECLARACIONES</div>
-    <div class="section-sub">Palabras de los pilotos — Temporada 2026</div>
+    <div class="section-sub">Palabras de los pilotos — Temporada ${currentSeason}</div>
     <div class="decl-filters">${filterBtns}</div>
     ${content}
   `)
@@ -1182,7 +1214,7 @@ function renderCircuitos() {
 
   set(`
     <div class="section-title">CIRCUITOS</div>
-    <div class="section-sub">Temporada 2026 — ${CIRCUITS.length} circuitos</div>
+    <div class="section-sub">Temporada ${currentSeason} — ${CIRCUITS.length} circuitos</div>
     <div class="circuits-grid">${cards}</div>
   `)
 }
@@ -1271,7 +1303,7 @@ function renderReglamento() {
   `).join('')
 
   set(`
-    <div class="section-title">REGLAMENTO 2026</div>
+    <div class="section-title">REGLAMENTO ${currentSeason}</div>
     <div class="section-sub">Principales cambios del nuevo reglamento técnico y deportivo</div>
     <div class="reg-grid">${html}</div>
 
@@ -1506,13 +1538,14 @@ async function init() {
   let dot = 0
   const timer = setInterval(() => {
     dot = (dot + 1) % 4
-    main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Cargando temporada 2026${'.'.repeat(dot)}</p></div>`
+    main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Cargando temporada ${currentSeason}${'.'.repeat(dot)}</p></div>`
   }, 600)
   try {
     await fetchAll()
     _lastFetch = Date.now()
     clearInterval(timer)
     setupTabs()
+    setupSeasonSelector()
     renderHeaderInfo()
     renderTab('resumen')
     startLivePolling()
