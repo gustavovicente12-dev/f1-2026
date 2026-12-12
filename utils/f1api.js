@@ -13,7 +13,16 @@ async function apiFetch(path) {
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), TIMEOUT)
   try {
-    const res  = await fetch(`${BASE}${path}`, { signal: ctrl.signal })
+    const res  = await fetch(`${BASE}${path}`, {
+      signal: ctrl.signal,
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        'Accept': 'application/json, text/plain, */*',
+        'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8',
+        'Referer': 'https://jolpi.ca/',
+        'Origin': 'https://jolpi.ca',
+      },
+    })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const data = await res.json()
     CACHE.set(path, { data, ts: now })
@@ -179,7 +188,7 @@ function fmtDob(dob) {
 }
 
 async function fetchDriverStandings() {
-  const json = await apiFetch('/current/driverStandings.json')
+  const json = await apiFetch('/2026/driverStandings.json')
   const list = json.MRData.StandingsTable.StandingsLists[0]?.DriverStandings || []
   return list.map(e => ({
     pos:    +e.position,
@@ -200,7 +209,7 @@ async function fetchDriverStandings() {
 // ── Constructor standings ─────────────────────────────────────────
 
 async function fetchConstructorStandings(drivers) {
-  const json = await apiFetch('/current/constructorStandings.json')
+  const json = await apiFetch('/2026/constructorStandings.json')
   const list = json.MRData.StandingsTable.StandingsLists[0]?.ConstructorStandings || []
   return list.map(e => {
     const team = normTeam(e.Constructor.name)
@@ -222,8 +231,8 @@ async function fetchConstructorStandings(drivers) {
 
 async function fetchSchedule() {
   const [schedJson, resultsJson] = await Promise.all([
-    apiFetch('/current.json'),
-    apiFetch('/current/results.json?limit=500'),
+    apiFetch('/2026.json'),
+    apiFetch('/2026/results.json?limit=500'),
   ])
   const races   = schedJson.MRData.RaceTable.Races || []
   const results = resultsJson.MRData.RaceTable.Races || []
@@ -269,7 +278,7 @@ async function fetchSchedule() {
 
 async function fetchRaceResults(round, raceName) {
   try {
-    const json = await apiFetch(`/current/${round}/results.json`)
+    const json = await apiFetch(`/2026/${round}/results.json`)
     const race = json.MRData.RaceTable.Races[0]
     if (!race) return []
     return (race.Results || []).map(r => ({
@@ -292,7 +301,7 @@ async function fetchRaceResults(round, raceName) {
 
 async function fetchSprintResults(round, raceName) {
   try {
-    const json = await apiFetch(`/current/${round}/sprint.json`)
+    const json = await apiFetch(`/2026/${round}/sprint.json`)
     const race = json.MRData.RaceTable.Races[0]
     if (!race) return []
     return (race.SprintResults || []).map(r => ({

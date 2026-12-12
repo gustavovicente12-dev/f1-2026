@@ -11,8 +11,8 @@ router.get('/', async (req, res) => {
       let qualJson, sprintJson
       try {
         ;[qualJson, sprintJson] = await Promise.all([
-          apiFetch(`/current/${r.round}/qualifying.json`),
-          r.has_sprint ? apiFetch(`/current/${r.round}/sprint.json`) : Promise.resolve(null),
+          apiFetch(`/2026/${r.round}/qualifying.json`),
+          r.has_sprint ? apiFetch(`/2026/${r.round}/sprint.json`) : Promise.resolve(null),
         ])
       } catch {
         return null
