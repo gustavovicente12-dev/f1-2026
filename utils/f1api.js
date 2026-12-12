@@ -1,39 +1,48 @@
 /* ── Jolpica / Ergast API wrapper con cache ──────────────────────── */
 
-const BASE    = 'https://api.jolpi.ca/ergast/f1'
-const CACHE   = new Map()
-const TTL     = 5 * 60 * 1000   // 5 minutos
-const TIMEOUT = 10 * 1000       // 10 segundos por request
+const BASE      = 'https://api.jolpi.ca/ergast/f1'
+const CACHE     = new Map()
+const IN_FLIGHT = new Map()           // deduplicación de requests concurrentes
+const TTL       = 5 * 60 * 1000      // 5 minutos
+const TIMEOUT   = 15 * 1000          // 15 segundos por request
 
 async function apiFetch(path) {
   const now = Date.now()
   const hit = CACHE.get(path)
   if (hit && now - hit.ts < TTL) return hit.data
 
-  const ctrl = new AbortController()
-  const timer = setTimeout(() => ctrl.abort(), TIMEOUT)
-  try {
-    const res  = await fetch(`${BASE}${path}`, {
-      signal: ctrl.signal,
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-        'Accept': 'application/json, text/plain, */*',
-        'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8',
-        'Referer': 'https://jolpi.ca/',
-        'Origin': 'https://jolpi.ca',
-      },
-    })
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    const data = await res.json()
-    CACHE.set(path, { data, ts: now })
-    return data
-  } catch (err) {
-    // Stale-while-error: si hay datos cacheados (aunque vencidos), usarlos
-    if (hit) return hit.data
-    throw err
-  } finally {
-    clearTimeout(timer)
-  }
+  // Si hay un request en vuelo para el mismo path, esperamos ese resultado
+  if (IN_FLIGHT.has(path)) return IN_FLIGHT.get(path)
+
+  const promise = (async () => {
+    const ctrl = new AbortController()
+    const timer = setTimeout(() => ctrl.abort(), TIMEOUT)
+    try {
+      const res  = await fetch(`${BASE}${path}`, {
+        signal: ctrl.signal,
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+          'Accept': 'application/json, text/plain, */*',
+          'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8',
+          'Referer': 'https://jolpi.ca/',
+          'Origin': 'https://jolpi.ca',
+        },
+      })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const data = await res.json()
+      CACHE.set(path, { data, ts: now })
+      return data
+    } catch (err) {
+      if (hit) return hit.data
+      throw err
+    } finally {
+      clearTimeout(timer)
+      IN_FLIGHT.delete(path)
+    }
+  })()
+
+  IN_FLIGHT.set(path, promise)
+  return promise
 }
 
 // ── Lookup tables ─────────────────────────────────────────────────
@@ -80,6 +89,7 @@ const RACE_SHORT = {
   'Mexico City Grand Prix':  'México',
   'São Paulo Grand Prix':    'Brasil',
   'Brazilian Grand Prix':    'Brasil',
+  'Malaysian Grand Prix':    'Malaysia',
   'Las Vegas Grand Prix':    'Las Vegas',
   'Qatar Grand Prix':        'Qatar',
   'Abu Dhabi Grand Prix':    'Abu Dhabi',
@@ -320,19 +330,32 @@ async function fetchSprintResults(round, raceName) {
   }
 }
 
+// ── Concurrency limiter — evita burst de requests a Jolpica ──────
+
+async function runBatched(items, fn, batchSize = 4, delayMs = 250) {
+  const results = []
+  for (let i = 0; i < items.length; i += batchSize) {
+    const batch = items.slice(i, i + batchSize)
+    const batchResults = await Promise.all(batch.map(fn))
+    results.push(...batchResults)
+    if (i + batchSize < items.length) {
+      await new Promise(r => setTimeout(r, delayMs))
+    }
+  }
+  return results
+}
+
 // ── All completed results (race + sprint) ─────────────────────────
 
 async function fetchAllResults(schedule) {
   const done    = (schedule || []).filter(r => r.status === 'done')
   const sprints = done.filter(r => r.has_sprint)
 
-  // fetchRaceResults/fetchSprintResults ya capturan errores individuales, no pueden tirar
-  const allArrays = await Promise.all([
-    ...done.map(r => fetchRaceResults(r.round, r.name)),
-    ...sprints.map(r => fetchSprintResults(r.round, r.name)),
-  ])
+  // Batches de 4 con 250ms entre batches para no gatillar rate-limit de Cloudflare
+  const raceArrays   = await runBatched(done,    r => fetchRaceResults(r.round, r.name))
+  const sprintArrays = await runBatched(sprints, r => fetchSprintResults(r.round, r.name))
 
-  return allArrays.flat()
+  return [...raceArrays, ...sprintArrays].flat()
 }
 
 // ── Race points for evolution chart ──────────────────────────────
@@ -362,6 +385,7 @@ function buildRacePoints(allResultsRaw, schedule) {
 module.exports = {
   apiFetch,
   NAT_FLAGS,
+  runBatched,
   fetchDriverStandings,
   fetchConstructorStandings,
   fetchSchedule,

@@ -1,0 +1,899 @@
+﻿[
+  {
+    "round": 1,
+    "flag": "au",
+    "name": "Australia",
+    "circuit": "Albert Park Grand Prix Circuit",
+    "date_str": "2026-03-08",
+    "status": "done",
+    "winner": "Russell",
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "22:30",
+        "day": "Jue",
+        "utc": 1772760600000
+      },
+      "fp2": {
+        "time": "02:00",
+        "day": "Vie",
+        "utc": 1772773200000
+      },
+      "fp3": {
+        "time": "22:30",
+        "day": "Vie",
+        "utc": 1772847000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "02:00",
+        "day": "SÃ¡b",
+        "utc": 1772859600000
+      },
+      "race": {
+        "time": "01:00",
+        "day": "Dom",
+        "utc": 1772942400000
+      }
+    }
+  },
+  {
+    "round": 2,
+    "flag": "cn",
+    "name": "China",
+    "circuit": "Shanghai International Circuit",
+    "date_str": "2026-03-15",
+    "status": "done",
+    "winner": "Antonelli",
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "00:30",
+        "day": "Vie",
+        "utc": 1773372600000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "04:30",
+        "day": "Vie",
+        "utc": 1773387000000
+      },
+      "sprint": {
+        "time": "00:00",
+        "day": "SÃ¡b",
+        "utc": 1773457200000
+      },
+      "qualifying": {
+        "time": "04:00",
+        "day": "SÃ¡b",
+        "utc": 1773471600000
+      },
+      "race": {
+        "time": "04:00",
+        "day": "Dom",
+        "utc": 1773558000000
+      }
+    }
+  },
+  {
+    "round": 3,
+    "flag": "jp",
+    "name": "JapÃ³n",
+    "circuit": "Suzuka Circuit",
+    "date_str": "2026-03-29",
+    "status": "done",
+    "winner": "Antonelli",
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "23:30",
+        "day": "Jue",
+        "utc": 1774578600000
+      },
+      "fp2": {
+        "time": "03:00",
+        "day": "Vie",
+        "utc": 1774591200000
+      },
+      "fp3": {
+        "time": "23:30",
+        "day": "Vie",
+        "utc": 1774665000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "03:00",
+        "day": "SÃ¡b",
+        "utc": 1774677600000
+      },
+      "race": {
+        "time": "02:00",
+        "day": "Dom",
+        "utc": 1774760400000
+      }
+    }
+  },
+  {
+    "round": 4,
+    "flag": "us",
+    "name": "Miami",
+    "circuit": "Miami International Autodrome",
+    "date_str": "2026-05-03",
+    "status": "done",
+    "winner": "Antonelli",
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "13:00",
+        "day": "Vie",
+        "utc": 1777651200000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "17:30",
+        "day": "Vie",
+        "utc": 1777667400000
+      },
+      "sprint": {
+        "time": "13:00",
+        "day": "SÃ¡b",
+        "utc": 1777737600000
+      },
+      "qualifying": {
+        "time": "17:00",
+        "day": "SÃ¡b",
+        "utc": 1777752000000
+      },
+      "race": {
+        "time": "17:00",
+        "day": "Dom",
+        "utc": 1777838400000
+      }
+    }
+  },
+  {
+    "round": 5,
+    "flag": "ca",
+    "name": "CanadÃ¡",
+    "circuit": "Circuit Gilles Villeneuve",
+    "date_str": "2026-05-24",
+    "status": "done",
+    "winner": "Antonelli",
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "13:30",
+        "day": "Vie",
+        "utc": 1779467400000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "17:30",
+        "day": "Vie",
+        "utc": 1779481800000
+      },
+      "sprint": {
+        "time": "13:00",
+        "day": "SÃ¡b",
+        "utc": 1779552000000
+      },
+      "qualifying": {
+        "time": "17:00",
+        "day": "SÃ¡b",
+        "utc": 1779566400000
+      },
+      "race": {
+        "time": "17:00",
+        "day": "Dom",
+        "utc": 1779652800000
+      }
+    }
+  },
+  {
+    "round": 6,
+    "flag": "mc",
+    "name": "MÃ³naco",
+    "circuit": "Circuit de Monaco",
+    "date_str": "2026-06-07",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1780659000000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1780671600000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1780741800000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1780754400000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1780837200000
+      }
+    }
+  },
+  {
+    "round": 7,
+    "flag": "es",
+    "name": "EspaÃ±a",
+    "circuit": "Circuit de Barcelona-Catalunya",
+    "date_str": "2026-06-14",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1781263800000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1781276400000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1781346600000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1781359200000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1781442000000
+      }
+    }
+  },
+  {
+    "round": 8,
+    "flag": "at",
+    "name": "Austria",
+    "circuit": "Red Bull Ring",
+    "date_str": "2026-06-28",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1782473400000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1782486000000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1782556200000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1782568800000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1782651600000
+      }
+    }
+  },
+  {
+    "round": 9,
+    "flag": "gb",
+    "name": "Gran BretaÃ±a",
+    "circuit": "Silverstone Circuit",
+    "date_str": "2026-07-05",
+    "status": "done",
+    "winner": null,
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1783078200000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "12:30",
+        "day": "Vie",
+        "utc": 1783092600000
+      },
+      "sprint": {
+        "time": "08:00",
+        "day": "SÃ¡b",
+        "utc": 1783162800000
+      },
+      "qualifying": {
+        "time": "12:00",
+        "day": "SÃ¡b",
+        "utc": 1783177200000
+      },
+      "race": {
+        "time": "11:00",
+        "day": "Dom",
+        "utc": 1783260000000
+      }
+    }
+  },
+  {
+    "round": 10,
+    "flag": "be",
+    "name": "BÃ©lgica",
+    "circuit": "Circuit de Spa-Francorchamps",
+    "date_str": "2026-07-19",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1784287800000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1784300400000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1784370600000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1784383200000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1784466000000
+      }
+    }
+  },
+  {
+    "round": 11,
+    "flag": "hu",
+    "name": "HungrÃ­a",
+    "circuit": "Hungaroring",
+    "date_str": "2026-07-26",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1784892600000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1784905200000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1784975400000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1784988000000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1785070800000
+      }
+    }
+  },
+  {
+    "round": 12,
+    "flag": "nl",
+    "name": "PaÃ­ses Bajos",
+    "circuit": "Circuit Park Zandvoort",
+    "date_str": "2026-08-23",
+    "status": "done",
+    "winner": null,
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "07:30",
+        "day": "Vie",
+        "utc": 1787308200000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "11:30",
+        "day": "Vie",
+        "utc": 1787322600000
+      },
+      "sprint": {
+        "time": "07:00",
+        "day": "SÃ¡b",
+        "utc": 1787392800000
+      },
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1787407200000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1787490000000
+      }
+    }
+  },
+  {
+    "round": 13,
+    "flag": "it",
+    "name": "Italia",
+    "circuit": "Autodromo Nazionale di Monza",
+    "date_str": "2026-09-06",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "07:30",
+        "day": "Vie",
+        "utc": 1788517800000
+      },
+      "fp2": {
+        "time": "11:00",
+        "day": "Vie",
+        "utc": 1788530400000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1788604200000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1788616800000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1788699600000
+      }
+    }
+  },
+  {
+    "round": 14,
+    "flag": "es",
+    "name": "Madrid",
+    "circuit": "Circuito de Madrid",
+    "date_str": "2026-09-13",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "08:30",
+        "day": "Vie",
+        "utc": 1789126200000
+      },
+      "fp2": {
+        "time": "12:00",
+        "day": "Vie",
+        "utc": 1789138800000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1789209000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1789221600000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1789304400000
+      }
+    }
+  },
+  {
+    "round": 15,
+    "flag": "az",
+    "name": "AzerbaiyÃ¡n",
+    "circuit": "Baku City Circuit",
+    "date_str": "2026-09-26",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "05:30",
+        "day": "Jue",
+        "utc": 1790238600000
+      },
+      "fp2": {
+        "time": "09:00",
+        "day": "Jue",
+        "utc": 1790251200000
+      },
+      "fp3": {
+        "time": "05:30",
+        "day": "Vie",
+        "utc": 1790325000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "09:00",
+        "day": "Vie",
+        "utc": 1790337600000
+      },
+      "race": {
+        "time": "08:00",
+        "day": "SÃ¡b",
+        "utc": 1790420400000
+      }
+    }
+  },
+  {
+    "round": 16,
+    "flag": "my",
+    "name": "Malaysia",
+    "circuit": "Sepang International Circuit",
+    "date_str": "2026-10-04",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "01:30",
+        "day": "Vie",
+        "utc": 1790915400000
+      },
+      "fp2": {
+        "time": "05:00",
+        "day": "Vie",
+        "utc": 1790928000000
+      },
+      "fp3": {
+        "time": "01:30",
+        "day": "SÃ¡b",
+        "utc": 1791001800000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "05:00",
+        "day": "SÃ¡b",
+        "utc": 1791014400000
+      },
+      "race": {
+        "time": "04:00",
+        "day": "Dom",
+        "utc": 1791097200000
+      }
+    }
+  },
+  {
+    "round": 17,
+    "flag": "sg",
+    "name": "Singapur",
+    "circuit": "Marina Bay Street Circuit",
+    "date_str": "2026-10-11",
+    "status": "done",
+    "winner": null,
+    "has_sprint": true,
+    "sessions": {
+      "fp1": {
+        "time": "05:30",
+        "day": "Vie",
+        "utc": 1791534600000
+      },
+      "fp2": null,
+      "fp3": null,
+      "sq": {
+        "time": "09:30",
+        "day": "Vie",
+        "utc": 1791549000000
+      },
+      "sprint": {
+        "time": "06:00",
+        "day": "SÃ¡b",
+        "utc": 1791622800000
+      },
+      "qualifying": {
+        "time": "10:00",
+        "day": "SÃ¡b",
+        "utc": 1791637200000
+      },
+      "race": {
+        "time": "09:00",
+        "day": "Dom",
+        "utc": 1791720000000
+      }
+    }
+  },
+  {
+    "round": 18,
+    "flag": "us",
+    "name": "EE.UU.",
+    "circuit": "Circuit of the Americas",
+    "date_str": "2026-10-25",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "14:30",
+        "day": "Vie",
+        "utc": 1792776600000
+      },
+      "fp2": {
+        "time": "18:00",
+        "day": "Vie",
+        "utc": 1792789200000
+      },
+      "fp3": {
+        "time": "14:30",
+        "day": "SÃ¡b",
+        "utc": 1792863000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "18:00",
+        "day": "SÃ¡b",
+        "utc": 1792875600000
+      },
+      "race": {
+        "time": "17:00",
+        "day": "Dom",
+        "utc": 1792958400000
+      }
+    }
+  },
+  {
+    "round": 19,
+    "flag": "mx",
+    "name": "MÃ©xico",
+    "circuit": "AutÃ³dromo Hermanos RodrÃ­guez",
+    "date_str": "2026-11-01",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "15:30",
+        "day": "Vie",
+        "utc": 1793385000000
+      },
+      "fp2": {
+        "time": "19:00",
+        "day": "Vie",
+        "utc": 1793397600000
+      },
+      "fp3": {
+        "time": "14:30",
+        "day": "SÃ¡b",
+        "utc": 1793467800000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "18:00",
+        "day": "SÃ¡b",
+        "utc": 1793480400000
+      },
+      "race": {
+        "time": "17:00",
+        "day": "Dom",
+        "utc": 1793563200000
+      }
+    }
+  },
+  {
+    "round": 20,
+    "flag": "br",
+    "name": "Brasil",
+    "circuit": "AutÃ³dromo JosÃ© Carlos Pace",
+    "date_str": "2026-11-08",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "12:30",
+        "day": "Vie",
+        "utc": 1793979000000
+      },
+      "fp2": {
+        "time": "16:00",
+        "day": "Vie",
+        "utc": 1793991600000
+      },
+      "fp3": {
+        "time": "11:30",
+        "day": "SÃ¡b",
+        "utc": 1794061800000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "15:00",
+        "day": "SÃ¡b",
+        "utc": 1794074400000
+      },
+      "race": {
+        "time": "14:00",
+        "day": "Dom",
+        "utc": 1794157200000
+      }
+    }
+  },
+  {
+    "round": 21,
+    "flag": "us",
+    "name": "Las Vegas",
+    "circuit": "Las Vegas Strip Street Circuit",
+    "date_str": "2026-11-22",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "21:30",
+        "day": "Jue",
+        "utc": 1795134600000
+      },
+      "fp2": {
+        "time": "01:00",
+        "day": "Vie",
+        "utc": 1795147200000
+      },
+      "fp3": {
+        "time": "21:30",
+        "day": "Vie",
+        "utc": 1795221000000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "01:00",
+        "day": "SÃ¡b",
+        "utc": 1795233600000
+      },
+      "race": {
+        "time": "01:00",
+        "day": "Dom",
+        "utc": 1795320000000
+      }
+    }
+  },
+  {
+    "round": 22,
+    "flag": "qa",
+    "name": "Qatar",
+    "circuit": "Lusail International Circuit",
+    "date_str": "2026-11-29",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "10:30",
+        "day": "Vie",
+        "utc": 1795786200000
+      },
+      "fp2": {
+        "time": "14:00",
+        "day": "Vie",
+        "utc": 1795798800000
+      },
+      "fp3": {
+        "time": "11:30",
+        "day": "SÃ¡b",
+        "utc": 1795876200000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "15:00",
+        "day": "SÃ¡b",
+        "utc": 1795888800000
+      },
+      "race": {
+        "time": "13:00",
+        "day": "Dom",
+        "utc": 1795968000000
+      }
+    }
+  },
+  {
+    "round": 23,
+    "flag": "ae",
+    "name": "Abu Dhabi",
+    "circuit": "Yas Marina Circuit",
+    "date_str": "2026-12-06",
+    "status": "done",
+    "winner": null,
+    "has_sprint": false,
+    "sessions": {
+      "fp1": {
+        "time": "06:30",
+        "day": "Vie",
+        "utc": 1796376600000
+      },
+      "fp2": {
+        "time": "10:00",
+        "day": "Vie",
+        "utc": 1796389200000
+      },
+      "fp3": {
+        "time": "07:30",
+        "day": "SÃ¡b",
+        "utc": 1796466600000
+      },
+      "sq": null,
+      "sprint": null,
+      "qualifying": {
+        "time": "11:00",
+        "day": "SÃ¡b",
+        "utc": 1796479200000
+      },
+      "race": {
+        "time": "10:00",
+        "day": "Dom",
+        "utc": 1796562000000
+      }
+    }
+  }
+]
