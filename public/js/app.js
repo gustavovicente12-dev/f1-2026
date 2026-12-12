@@ -946,6 +946,7 @@ function renderNoticias() {
 let declFilter = 'all'
 
 function renderDeclaraciones() {
+  if (currentSeason !== 2026) { set(emptySeasonHtml(currentSeason)); return }
   const decls = appData.declarations || []
 
   const flagMap = {}
@@ -1460,6 +1461,7 @@ const HIGHLIGHTS = [
 ]
 
 function renderHighlights() {
+  if (currentSeason !== 2026) { set(emptySeasonHtml(currentSeason)); return }
   const data = (appData.highlights && appData.highlights.length) ? appData.highlights : HIGHLIGHTS
   const cards = data.map(gp => {
     const videoCards = gp.videos.map(v => `
@@ -1497,6 +1499,7 @@ function openHighlight(videoId) {
 // ── POST-RACING ────────────────────────────────────────────────────
 
 function renderPostRacing() {
+  if (currentSeason !== 2026) { set(emptySeasonHtml(currentSeason)); return }
   const data = appData.postracing || []
 
   if (!data.length) {
