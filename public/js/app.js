@@ -240,6 +240,7 @@ function setupSeasonSelector() {
     const btn = e.target.closest('.season-btn')
     if (!btn || +btn.dataset.season === currentSeason) return
     currentSeason = +btn.dataset.season
+    document.body.dataset.season = currentSeason
     document.querySelectorAll('.season-btn').forEach(b =>
       b.classList.toggle('active', +b.dataset.season === currentSeason)
     )
@@ -1534,6 +1535,7 @@ function renderPostRacing() {
 // ── Init ───────────────────────────────────────────────────────────
 
 async function init() {
+  document.body.dataset.season = currentSeason
   const main = document.getElementById('main')
   let dot = 0
   const timer = setInterval(() => {
