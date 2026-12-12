@@ -64,7 +64,7 @@ const COUNTRY_FLAGS = {
   'UK':'gb','Belgium':'be','Hungary':'hu','Netherlands':'nl',
   'Italy':'it','Azerbaijan':'az','Singapore':'sg','Mexico':'mx',
   'Brazil':'br','Qatar':'qa','UAE':'ae','Saudi Arabia':'sa',
-  'Bahrain':'bh',
+  'Bahrain':'bh','Malaysia':'my',
 }
 
 const RACE_SHORT = {
