@@ -31,6 +31,9 @@ body[data-season="2027"] {
   --red-a20:    rgba(0,87,255,.20);
   --red-a25:    rgba(0,87,255,.25);
 }
+body[data-season="2027"] .logo-f1-img {
+  filter: hue-rotate(215deg) saturate(1.1);
+}
 
 /* ─── Reset ─────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
