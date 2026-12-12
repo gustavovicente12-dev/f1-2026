@@ -1,7 +1,7 @@
-﻿[
+[
   {
     "round": 3,
-    "name": "JapÃ³n",
+    "name": "Japón",
     "flag": "jp",
     "date_str": "2026-03-29",
     "has_sprint": false,
@@ -103,7 +103,7 @@
         "team": "Red Bull",
         "q1": "1:30.519",
         "q2": "1:30.262",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -112,16 +112,16 @@
         "team": "Haas",
         "q1": "1:30.915",
         "q2": "1:30.309",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:30.358",
         "q2": "1:30.387",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -130,7 +130,7 @@
         "team": "Racing Bulls",
         "q1": "1:30.657",
         "q2": "1:30.495",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -139,7 +139,7 @@
         "team": "Alpine",
         "q1": "1:30.931",
         "q2": "1:30.627",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -148,7 +148,7 @@
         "team": "Williams",
         "q1": "1:30.927",
         "q2": "1:31.033",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -156,8 +156,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:31.088",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -165,17 +165,17 @@
         "driver_code": "BEA",
         "team": "Haas",
         "q1": "1:31.090",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:32.206",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -183,8 +183,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:32.330",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -192,8 +192,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:32.646",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -201,15 +201,15 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:32.920",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 5,
-    "name": "CanadÃ¡",
+    "name": "Canadá",
     "flag": "ca",
     "date_str": "2026-05-24",
     "has_sprint": true,
@@ -306,12 +306,12 @@
       },
       {
         "pos": 11,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:14.562",
         "q2": "1:13.886",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -320,7 +320,7 @@
         "team": "Racing Bulls",
         "q1": "1:14.346",
         "q2": "1:13.897",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -329,7 +329,7 @@
         "team": "Audi",
         "q1": "1:14.775",
         "q2": "1:14.071",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -338,7 +338,7 @@
         "team": "Alpine",
         "q1": "1:14.698",
         "q2": "1:14.187",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -347,7 +347,7 @@
         "team": "Williams",
         "q1": "1:14.276",
         "q2": "1:14.273",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -356,7 +356,7 @@
         "team": "Haas",
         "q1": "1:14.449",
         "q2": "1:14.416",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -364,8 +364,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:14.845",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -373,8 +373,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:14.851",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -382,17 +382,17 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:15.196",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:15.429",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -400,8 +400,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:16.195",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -409,8 +409,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:16.272",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": [
@@ -497,7 +497,7 @@
       {
         "sq_pos": 11,
         "race_pos": 15,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "fastest_lap": "1:16.297"
@@ -537,7 +537,7 @@
       {
         "sq_pos": 16,
         "race_pos": 14,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "fastest_lap": "1:16.641"
@@ -594,7 +594,7 @@
   },
   {
     "round": 6,
-    "name": "MÃ³naco",
+    "name": "Mónaco",
     "flag": "mc",
     "date_str": "2026-06-07",
     "has_sprint": false,
@@ -696,7 +696,7 @@
         "team": "Williams",
         "q1": "1:14.321",
         "q2": "1:13.787",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -705,16 +705,16 @@
         "team": "Williams",
         "q1": "1:14.348",
         "q2": "1:13.815",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:13.923",
         "q2": "1:13.902",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -723,7 +723,7 @@
         "team": "Alpine",
         "q1": "1:14.573",
         "q2": "1:13.995",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -732,7 +732,7 @@
         "team": "Racing Bulls",
         "q1": "1:14.685",
         "q2": "1:14.248",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -740,8 +740,8 @@
         "driver_code": "BOR",
         "team": "Audi",
         "q1": "1:14.683",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -749,17 +749,17 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:14.722",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:14.747",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -767,8 +767,8 @@
         "driver_code": "BEA",
         "team": "Haas",
         "q1": "1:14.814",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -776,8 +776,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:15.283",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -785,8 +785,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:15.349",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -794,15 +794,15 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:16.061",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 7,
-    "name": "EspaÃ±a",
+    "name": "España",
     "flag": "es",
     "date_str": "2026-06-14",
     "has_sprint": false,
@@ -881,7 +881,7 @@
       },
       {
         "pos": 9,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:16.066",
@@ -895,7 +895,7 @@
         "team": "Ferrari",
         "q1": "1:15.964",
         "q2": "1:15.281",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 11,
@@ -904,7 +904,7 @@
         "team": "Racing Bulls",
         "q1": "1:16.425",
         "q2": "1:15.840",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -913,7 +913,7 @@
         "team": "Audi",
         "q1": "1:16.616",
         "q2": "1:16.001",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -922,7 +922,7 @@
         "team": "Alpine",
         "q1": "1:16.590",
         "q2": "1:16.191",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -931,7 +931,7 @@
         "team": "Alpine",
         "q1": "1:16.599",
         "q2": "1:16.261",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -940,7 +940,7 @@
         "team": "Haas",
         "q1": "1:16.571",
         "q2": "1:16.389",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -949,7 +949,7 @@
         "team": "Williams",
         "q1": "1:16.881",
         "q2": "1:17.827",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -957,8 +957,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:17.073",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -966,17 +966,17 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:17.424",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:17.545",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -984,8 +984,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:17.757",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -993,8 +993,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:18.758",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -1002,8 +1002,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:18.815",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
@@ -1112,7 +1112,7 @@
         "team": "Alpine",
         "q1": "1:08.038",
         "q2": "1:07.223",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -1121,7 +1121,7 @@
         "team": "Audi",
         "q1": "1:08.035",
         "q2": "1:07.293",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -1130,16 +1130,16 @@
         "team": "Haas",
         "q1": "1:08.061",
         "q2": "1:07.523",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:08.066",
         "q2": "1:07.611",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -1148,7 +1148,7 @@
         "team": "Haas",
         "q1": "1:08.231",
         "q2": "1:07.817",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -1157,7 +1157,7 @@
         "team": "Alpine",
         "q1": "1:07.894",
         "q2": "1:08.171",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -1165,8 +1165,8 @@
         "driver_code": "SAI",
         "team": "Williams",
         "q1": "1:08.252",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -1174,17 +1174,17 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:08.509",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:08.945",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -1192,8 +1192,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:09.030",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -1201,8 +1201,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:09.942",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -1210,15 +1210,15 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:10.363",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 9,
-    "name": "Gran BretaÃ±a",
+    "name": "Gran Bretaña",
     "flag": "gb",
     "date_str": "2026-07-05",
     "has_sprint": true,
@@ -1320,7 +1320,7 @@
         "team": "Audi",
         "q1": "1:30.269",
         "q2": "1:29.461",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -1329,16 +1329,16 @@
         "team": "Alpine",
         "q1": "1:30.345",
         "q2": "1:30.063",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:29.539",
         "q2": "1:30.076",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -1347,7 +1347,7 @@
         "team": "Haas",
         "q1": "1:30.570",
         "q2": "1:30.501",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -1356,7 +1356,7 @@
         "team": "Williams",
         "q1": "1:30.562",
         "q2": "1:30.623",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -1365,7 +1365,7 @@
         "team": "Williams",
         "q1": "1:30.638",
         "q2": "1:31.341",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -1373,8 +1373,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:30.680",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -1382,8 +1382,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:31.227",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -1391,17 +1391,17 @@
         "driver_code": "COL",
         "team": "Alpine",
         "q1": "1:31.321",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:31.451",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -1409,8 +1409,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:32.863",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -1418,8 +1418,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:33.025",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": [
@@ -1522,7 +1522,7 @@
       {
         "sq_pos": 13,
         "race_pos": 15,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "fastest_lap": "1:33.497"
@@ -1562,7 +1562,7 @@
       {
         "sq_pos": 18,
         "race_pos": 22,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "fastest_lap": "1:34.528"
@@ -1603,7 +1603,7 @@
   },
   {
     "round": 10,
-    "name": "BÃ©lgica",
+    "name": "Bélgica",
     "flag": "be",
     "date_str": "2026-07-19",
     "has_sprint": false,
@@ -1696,7 +1696,7 @@
         "team": "Red Bull",
         "q1": "1:46.062",
         "q2": "1:45.823",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 11,
@@ -1705,7 +1705,7 @@
         "team": "Racing Bulls",
         "q1": "1:46.501",
         "q2": "1:46.120",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -1714,7 +1714,7 @@
         "team": "Alpine",
         "q1": "1:46.679",
         "q2": "1:46.331",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -1723,16 +1723,16 @@
         "team": "Alpine",
         "q1": "1:46.795",
         "q2": "1:46.392",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:46.893",
         "q2": "1:46.671",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -1741,7 +1741,7 @@
         "team": "Williams",
         "q1": "1:47.080",
         "q2": "1:46.777",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -1750,7 +1750,7 @@
         "team": "Haas",
         "q1": "1:47.113",
         "q2": "1:46.779",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -1758,8 +1758,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:47.120",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -1767,8 +1767,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:47.801",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -1776,17 +1776,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:47.823",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:47.971",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -1794,8 +1794,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:50.002",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -1803,15 +1803,15 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:50.177",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 11,
-    "name": "HungrÃ­a",
+    "name": "Hungría",
     "flag": "hu",
     "date_str": "2026-07-26",
     "has_sprint": false,
@@ -1899,7 +1899,7 @@
       },
       {
         "pos": 10,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:18.796",
@@ -1913,7 +1913,7 @@
         "team": "Racing Bulls",
         "q1": "1:19.161",
         "q2": "1:18.765",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -1922,7 +1922,7 @@
         "team": "Alpine",
         "q1": "1:19.741",
         "q2": "1:18.844",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -1931,7 +1931,7 @@
         "team": "Alpine",
         "q1": "1:19.771",
         "q2": "1:19.027",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -1940,7 +1940,7 @@
         "team": "Audi",
         "q1": "1:19.069",
         "q2": "1:19.105",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -1949,7 +1949,7 @@
         "team": "Haas",
         "q1": "1:20.010",
         "q2": "1:19.734",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -1958,7 +1958,7 @@
         "team": "Aston Martin",
         "q1": "1:20.126",
         "q2": "1:19.808",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -1966,8 +1966,8 @@
         "driver_code": "BEA",
         "team": "Haas",
         "q1": "1:20.233",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -1975,8 +1975,8 @@
         "driver_code": "SAI",
         "team": "Williams",
         "q1": "1:20.621",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -1984,8 +1984,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:20.658",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -1993,8 +1993,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:20.659",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -2002,24 +2002,24 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:20.886",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:21.322",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 12,
-    "name": "PaÃ­ses Bajos",
+    "name": "Países Bajos",
     "flag": "nl",
     "date_str": "2026-08-23",
     "has_sprint": true,
@@ -2121,7 +2121,7 @@
         "team": "Alpine",
         "q1": "1:13.115",
         "q2": "1:12.616",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -2130,16 +2130,16 @@
         "team": "Racing Bulls",
         "q1": "1:13.085",
         "q2": "1:12.627",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:13.188",
         "q2": "1:12.797",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -2148,7 +2148,7 @@
         "team": "Alpine",
         "q1": "1:13.322",
         "q2": "1:12.800",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -2157,7 +2157,7 @@
         "team": "Haas",
         "q1": "1:13.544",
         "q2": "1:13.137",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -2166,7 +2166,7 @@
         "team": "Williams",
         "q1": "1:13.552",
         "q2": "1:13.182",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -2174,8 +2174,8 @@
         "driver_code": "SAI",
         "team": "Williams",
         "q1": "1:13.574",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -2183,8 +2183,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:13.650",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -2192,8 +2192,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:13.818",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -2201,8 +2201,8 @@
         "driver_code": "BEA",
         "team": "Haas",
         "q1": "1:13.826",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -2210,17 +2210,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:14.371",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:14.600",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": [
@@ -2331,7 +2331,7 @@
       {
         "sq_pos": 14,
         "race_pos": "DNF",
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "fastest_lap": "1:17.706"
@@ -2379,7 +2379,7 @@
       {
         "sq_pos": 20,
         "race_pos": 21,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "fastest_lap": "1:17.462"
@@ -2506,7 +2506,7 @@
         "team": "Audi",
         "q1": "1:22.946",
         "q2": "1:22.517",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -2515,16 +2515,16 @@
         "team": "Haas",
         "q1": "1:22.906",
         "q2": "1:22.756",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:23.440",
         "q2": "1:22.779",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -2533,7 +2533,7 @@
         "team": "Red Bull",
         "q1": "1:22.989",
         "q2": "1:22.821",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -2542,7 +2542,7 @@
         "team": "Williams",
         "q1": "1:23.616",
         "q2": "1:23.453",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -2551,7 +2551,7 @@
         "team": "Haas",
         "q1": "1:23.466",
         "q2": "1:23.454",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -2559,8 +2559,8 @@
         "driver_code": "TSU",
         "team": "Racing Bulls",
         "q1": "1:23.755",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -2568,8 +2568,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:24.356",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -2577,17 +2577,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:24.364",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:24.595",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -2595,8 +2595,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:25.150",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -2604,8 +2604,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:25.222",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
@@ -2709,12 +2709,12 @@
       },
       {
         "pos": 11,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:34.417",
         "q2": "1:33.223",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -2723,7 +2723,7 @@
         "team": "Audi",
         "q1": "1:33.986",
         "q2": "1:33.388",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -2732,7 +2732,7 @@
         "team": "Haas",
         "q1": "1:34.667",
         "q2": "1:33.667",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -2741,7 +2741,7 @@
         "team": "Alpine",
         "q1": "1:34.246",
         "q2": "1:33.753",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -2750,7 +2750,7 @@
         "team": "Racing Bulls",
         "q1": "1:34.311",
         "q2": "1:34.084",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -2759,7 +2759,7 @@
         "team": "Williams",
         "q1": "1:35.307",
         "q2": "1:35.532",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -2767,8 +2767,8 @@
         "driver_code": "SAI",
         "team": "Williams",
         "q1": "1:35.312",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -2776,17 +2776,17 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:35.388",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:35.913",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -2794,15 +2794,15 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:38.011",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 15,
-    "name": "AzerbaiyÃ¡n",
+    "name": "Azerbaiyán",
     "flag": "az",
     "date_str": "2026-09-26",
     "has_sprint": false,
@@ -2904,7 +2904,7 @@
         "team": "Haas",
         "q1": "1:45.228",
         "q2": "1:44.775",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -2913,7 +2913,7 @@
         "team": "Racing Bulls",
         "q1": "1:45.535",
         "q2": "1:44.860",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -2922,7 +2922,7 @@
         "team": "Williams",
         "q1": "1:45.031",
         "q2": "1:45.001",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -2931,7 +2931,7 @@
         "team": "Haas",
         "q1": "1:45.039",
         "q2": "1:45.016",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -2940,7 +2940,7 @@
         "team": "Racing Bulls",
         "q1": "1:45.381",
         "q2": "1:45.106",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -2948,8 +2948,8 @@
         "driver_code": "ANT",
         "team": "Mercedes",
         "q1": "1:45.504",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -2957,17 +2957,17 @@
         "driver_code": "BOR",
         "team": "Audi",
         "q1": "1:45.799",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:45.920",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -2975,17 +2975,17 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:46.593",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:46.658",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -2993,8 +2993,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:47.337",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -3002,8 +3002,8 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:48.290",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
@@ -3112,7 +3112,7 @@
         "team": "Racing Bulls",
         "q1": "1:37.332",
         "q2": "1:37.023",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -3121,7 +3121,7 @@
         "team": "Aston Martin",
         "q1": "1:37.721",
         "q2": "1:37.220",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -3130,7 +3130,7 @@
         "team": "Williams",
         "q1": "1:37.651",
         "q2": "1:37.527",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -3139,7 +3139,7 @@
         "team": "Aston Martin",
         "q1": "1:37.729",
         "q2": "1:37.566",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -3147,8 +3147,8 @@
         "driver_code": "COL",
         "team": "Alpine",
         "q1": "1:37.179",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -3156,17 +3156,17 @@
         "driver_code": "LIN",
         "team": "Racing Bulls",
         "q1": "1:37.883",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 17,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:37.970",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -3174,8 +3174,8 @@
         "driver_code": "BEA",
         "team": "Haas",
         "q1": "1:37.980",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -3183,8 +3183,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:38.233",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -3192,8 +3192,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:38.600",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -3201,17 +3201,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:38.611",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:38.933",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
@@ -3315,12 +3315,12 @@
       },
       {
         "pos": 11,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:33.147",
         "q2": "1:32.784",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -3329,7 +3329,7 @@
         "team": "Haas",
         "q1": "1:33.356",
         "q2": "1:32.908",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -3338,7 +3338,7 @@
         "team": "Haas",
         "q1": "1:33.803",
         "q2": "1:33.323",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -3347,7 +3347,7 @@
         "team": "Williams",
         "q1": "1:33.774",
         "q2": "1:33.526",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -3356,7 +3356,7 @@
         "team": "Audi",
         "q1": "1:34.169",
         "q2": "1:33.658",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -3365,7 +3365,7 @@
         "team": "Alpine",
         "q1": "1:33.261",
         "q2": "1:33.787",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -3373,8 +3373,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:34.223",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -3382,8 +3382,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:34.289",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -3391,17 +3391,17 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:34.946",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:35.123",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -3409,17 +3409,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:35.984",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
         "driver_name": "Isack Hadjar",
         "driver_code": "HAD",
         "team": "Red Bull",
-        "q1": "â€”",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q1": "—",
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": [
@@ -3437,7 +3437,7 @@
         "driver_name": "George Russell",
         "driver_code": "RUS",
         "team": "Mercedes",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 3,
@@ -3493,7 +3493,7 @@
         "driver_name": "Isack Hadjar",
         "driver_code": "HAD",
         "team": "Red Bull",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 10,
@@ -3509,12 +3509,12 @@
         "driver_name": "Franco Colapinto",
         "driver_code": "COL",
         "team": "Alpine",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 12,
         "race_pos": 7,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "fastest_lap": "1:47.310"
@@ -3533,7 +3533,7 @@
         "driver_name": "Gabriel Bortoleto",
         "driver_code": "BOR",
         "team": "Audi",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 15,
@@ -3565,7 +3565,7 @@
         "driver_name": "Lance Stroll",
         "driver_code": "STR",
         "team": "Aston Martin",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 19,
@@ -3578,10 +3578,10 @@
       {
         "sq_pos": 20,
         "race_pos": "DNF",
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 21,
@@ -3589,7 +3589,7 @@
         "driver_name": "Valtteri Bottas",
         "driver_code": "BOT",
         "team": "Cadillac",
-        "fastest_lap": "â€”"
+        "fastest_lap": "—"
       },
       {
         "sq_pos": 22,
@@ -3696,7 +3696,7 @@
         "team": "Racing Bulls",
         "q1": "1:35.662",
         "q2": "1:35.058",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 11,
@@ -3705,16 +3705,16 @@
         "team": "Alpine",
         "q1": "1:35.969",
         "q2": "1:35.080",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:35.704",
         "q2": "1:35.158",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -3723,7 +3723,7 @@
         "team": "Audi",
         "q1": "1:35.632",
         "q2": "1:35.691",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -3732,7 +3732,7 @@
         "team": "Alpine",
         "q1": "1:35.898",
         "q2": "1:35.722",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -3741,7 +3741,7 @@
         "team": "Aston Martin",
         "q1": "1:36.240",
         "q2": "1:35.818",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -3750,7 +3750,7 @@
         "team": "Haas",
         "q1": "1:36.175",
         "q2": "1:36.031",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -3758,8 +3758,8 @@
         "driver_code": "OCO",
         "team": "Haas",
         "q1": "1:36.531",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -3767,8 +3767,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:36.677",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -3776,8 +3776,8 @@
         "driver_code": "SAI",
         "team": "Williams",
         "q1": "1:36.770",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -3785,17 +3785,17 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:36.967",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:37.433",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -3803,15 +3803,15 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:37.523",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
   },
   {
     "round": 19,
-    "name": "MÃ©xico",
+    "name": "México",
     "flag": "mx",
     "date_str": "2026-11-01",
     "has_sprint": false,
@@ -3899,12 +3899,12 @@
       },
       {
         "pos": 10,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:17.868",
         "q2": "1:17.306",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 11,
@@ -3913,7 +3913,7 @@
         "team": "Alpine",
         "q1": "1:18.517",
         "q2": "1:17.640",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -3922,7 +3922,7 @@
         "team": "McLaren",
         "q1": "1:17.659",
         "q2": "1:17.646",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -3931,7 +3931,7 @@
         "team": "Audi",
         "q1": "1:17.727",
         "q2": "1:17.680",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -3940,7 +3940,7 @@
         "team": "Haas",
         "q1": "1:18.083",
         "q2": "1:18.083",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -3949,7 +3949,7 @@
         "team": "Williams",
         "q1": "1:18.521",
         "q2": "1:18.885",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -3957,8 +3957,8 @@
         "driver_code": "ALB",
         "team": "Williams",
         "q1": "1:18.630",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -3966,8 +3966,8 @@
         "driver_code": "ALO",
         "team": "Aston Martin",
         "q1": "1:18.908",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -3975,8 +3975,8 @@
         "driver_code": "HIR",
         "team": "Haas",
         "q1": "1:18.958",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -3984,17 +3984,17 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:19.072",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:19.105",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
@@ -4002,17 +4002,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:19.852",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
         "driver_name": "Liam Lawson",
         "driver_code": "LAW",
         "team": "Racing Bulls",
-        "q1": "â€”",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q1": "—",
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null
@@ -4071,7 +4071,7 @@
       },
       {
         "pos": 6,
-        "driver_name": "Nico HÃ¼lkenberg",
+        "driver_name": "Nico Hülkenberg",
         "driver_code": "HUL",
         "team": "Audi",
         "q1": "1:31.693",
@@ -4121,7 +4121,7 @@
         "team": "Ferrari",
         "q1": "1:31.666",
         "q2": "1:30.001",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 12,
@@ -4130,7 +4130,7 @@
         "team": "McLaren",
         "q1": "1:32.251",
         "q2": "1:30.369",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 13,
@@ -4139,7 +4139,7 @@
         "team": "Haas",
         "q1": "1:32.809",
         "q2": "1:31.515",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 14,
@@ -4148,7 +4148,7 @@
         "team": "Racing Bulls",
         "q1": "1:32.306",
         "q2": "1:31.687",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 15,
@@ -4157,7 +4157,7 @@
         "team": "Williams",
         "q1": "1:32.959",
         "q2": "1:31.785",
-        "q3": "â€”"
+        "q3": "—"
       },
       {
         "pos": 16,
@@ -4165,8 +4165,8 @@
         "driver_code": "VER",
         "team": "Red Bull",
         "q1": "1:31.238",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 17,
@@ -4174,8 +4174,8 @@
         "driver_code": "COL",
         "team": "Alpine",
         "q1": "1:33.327",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 18,
@@ -4183,8 +4183,8 @@
         "driver_code": "GAS",
         "team": "Alpine",
         "q1": "1:33.449",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 19,
@@ -4192,8 +4192,8 @@
         "driver_code": "STR",
         "team": "Aston Martin",
         "q1": "1:33.653",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 20,
@@ -4201,17 +4201,17 @@
         "driver_code": "BOT",
         "team": "Cadillac",
         "q1": "1:33.774",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 21,
-        "driver_name": "Sergio PÃ©rez",
+        "driver_name": "Sergio Pérez",
         "driver_code": "PER",
         "team": "Cadillac",
         "q1": "1:34.509",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       },
       {
         "pos": 22,
@@ -4219,8 +4219,8 @@
         "driver_code": "BOR",
         "team": "Audi",
         "q1": "1:41.564",
-        "q2": "â€”",
-        "q3": "â€”"
+        "q2": "—",
+        "q3": "—"
       }
     ],
     "sprint_grid": null

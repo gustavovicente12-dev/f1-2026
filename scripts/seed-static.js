@@ -68,6 +68,7 @@ const RACE_SHORT = {
   'São Paulo Grand Prix':     'Brasil',
   'Brazilian Grand Prix':     'Brasil',
   'Malaysian Grand Prix':     'Malaysia',
+  'Bahrain Grand Prix in Malaysia': 'Malaysia',
   'Las Vegas Grand Prix':     'Las Vegas',
   'Qatar Grand Prix':         'Qatar',
   'Abu Dhabi Grand Prix':     'Abu Dhabi',

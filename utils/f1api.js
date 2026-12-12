@@ -90,6 +90,7 @@ const RACE_SHORT = {
   'São Paulo Grand Prix':    'Brasil',
   'Brazilian Grand Prix':    'Brasil',
   'Malaysian Grand Prix':    'Malaysia',
+  'Bahrain Grand Prix in Malaysia': 'Malaysia',
   'Las Vegas Grand Prix':    'Las Vegas',
   'Qatar Grand Prix':        'Qatar',
   'Abu Dhabi Grand Prix':    'Abu Dhabi',
@@ -123,6 +124,7 @@ const RACE_KEY = {
   'Abu Dhabi Grand Prix':    'abudhabi',
   'Saudi Arabian Grand Prix':'saudi',
   'Bahrain Grand Prix':      'bahrain',
+  'Bahrain Grand Prix in Malaysia': 'malaysia',
   // short Spanish names (used internally after raceShort())
   'Australia':'australia','China':'china','Japón':'japan','Miami':'miami',
   'Canadá':'canada','Mónaco':'monaco','España':'spain','Austria':'austria',
@@ -131,7 +133,7 @@ const RACE_KEY = {
   'Azerbaiyán':'azerbaijan','Singapur':'singapore','EE.UU.':'usa',
   'México':'mexico','Brasil':'brazil','Las Vegas':'lasvegas',
   'Qatar':'qatar','Abu Dhabi':'abudhabi','Arabia Saudita':'saudi',
-  'Bahrain':'bahrain',
+  'Bahrain':'bahrain','Malaysia':'malaysia',
 }
 
 const RACE_LABEL = {

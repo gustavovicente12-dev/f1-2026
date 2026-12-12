@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "race_name": "Australia",
     "race_type": "race",
@@ -168,7 +168,7 @@
     "race_name": "Australia",
     "race_type": "race",
     "pos": 16,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -234,7 +234,7 @@
     "race_name": "Australia",
     "race_type": "race",
     "pos": 22,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -355,7 +355,7 @@
     "race_name": "China",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -399,7 +399,7 @@
     "race_name": "China",
     "race_type": "race",
     "pos": 15,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -484,7 +484,7 @@
     "dnf": true
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Andrea Kimi Antonelli",
@@ -495,7 +495,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Oscar Piastri",
@@ -506,7 +506,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Charles Leclerc",
@@ -517,7 +517,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 4,
     "driver_name": "George Russell",
@@ -528,7 +528,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Lando Norris",
@@ -539,7 +539,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Lewis Hamilton",
@@ -550,7 +550,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Pierre Gasly",
@@ -561,7 +561,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Max Verstappen",
@@ -572,7 +572,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Liam Lawson",
@@ -583,7 +583,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Esteban Ocon",
@@ -594,10 +594,10 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -605,7 +605,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Isack Hadjar",
@@ -616,7 +616,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Gabriel Bortoleto",
@@ -627,7 +627,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Arvid Lindblad",
@@ -638,7 +638,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Carlos Sainz",
@@ -649,7 +649,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Franco Colapinto",
@@ -660,10 +660,10 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 17,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -671,7 +671,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Fernando Alonso",
@@ -682,7 +682,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Valtteri Bottas",
@@ -693,7 +693,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Alexander Albon",
@@ -704,7 +704,7 @@
     "dnf": false
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Lance Stroll",
@@ -715,7 +715,7 @@
     "dnf": true
   },
   {
-    "race_name": "JapÃ³n",
+    "race_name": "Japón",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Oliver Bearman",
@@ -894,7 +894,7 @@
     "race_name": "Miami",
     "race_type": "race",
     "pos": 16,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -927,7 +927,7 @@
     "race_name": "Miami",
     "race_type": "race",
     "pos": 19,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -968,7 +968,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Andrea Kimi Antonelli",
@@ -979,7 +979,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Lewis Hamilton",
@@ -990,7 +990,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Max Verstappen",
@@ -1001,7 +1001,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Charles Leclerc",
@@ -1012,7 +1012,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Isack Hadjar",
@@ -1023,7 +1023,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Franco Colapinto",
@@ -1034,7 +1034,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Liam Lawson",
@@ -1045,7 +1045,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Pierre Gasly",
@@ -1056,7 +1056,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Carlos Sainz",
@@ -1067,7 +1067,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Oliver Bearman",
@@ -1078,7 +1078,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Oscar Piastri",
@@ -1089,10 +1089,10 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 12,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -1100,7 +1100,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Gabriel Bortoleto",
@@ -1111,7 +1111,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Esteban Ocon",
@@ -1122,7 +1122,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Lance Stroll",
@@ -1133,7 +1133,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Valtteri Bottas",
@@ -1144,10 +1144,10 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 17,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -1155,7 +1155,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Lando Norris",
@@ -1166,7 +1166,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 19,
     "driver_name": "George Russell",
@@ -1177,7 +1177,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Fernando Alonso",
@@ -1188,7 +1188,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Alexander Albon",
@@ -1199,7 +1199,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Arvid Lindblad",
@@ -1210,7 +1210,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Andrea Kimi Antonelli",
@@ -1221,7 +1221,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Lewis Hamilton",
@@ -1232,7 +1232,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Isack Hadjar",
@@ -1243,7 +1243,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Oscar Piastri",
@@ -1254,7 +1254,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Liam Lawson",
@@ -1265,7 +1265,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Arvid Lindblad",
@@ -1276,7 +1276,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Pierre Gasly",
@@ -1287,7 +1287,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Alexander Albon",
@@ -1298,7 +1298,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Esteban Ocon",
@@ -1309,7 +1309,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Fernando Alonso",
@@ -1320,7 +1320,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Gabriel Bortoleto",
@@ -1331,7 +1331,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 12,
     "driver_name": "George Russell",
@@ -1342,10 +1342,10 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 13,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -1353,7 +1353,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Franco Colapinto",
@@ -1364,10 +1364,10 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 15,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -1375,7 +1375,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Carlos Sainz",
@@ -1386,7 +1386,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Charles Leclerc",
@@ -1397,7 +1397,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Lance Stroll",
@@ -1408,7 +1408,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Lando Norris",
@@ -1419,7 +1419,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Oliver Bearman",
@@ -1430,7 +1430,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Valtteri Bottas",
@@ -1441,7 +1441,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ³naco",
+    "race_name": "Mónaco",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Max Verstappen",
@@ -1452,7 +1452,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Lewis Hamilton",
@@ -1463,7 +1463,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 2,
     "driver_name": "George Russell",
@@ -1474,7 +1474,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Lando Norris",
@@ -1485,7 +1485,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Max Verstappen",
@@ -1496,7 +1496,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Oscar Piastri",
@@ -1507,7 +1507,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Isack Hadjar",
@@ -1518,7 +1518,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Pierre Gasly",
@@ -1529,7 +1529,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Liam Lawson",
@@ -1540,7 +1540,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Arvid Lindblad",
@@ -1551,7 +1551,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Franco Colapinto",
@@ -1562,7 +1562,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Gabriel Bortoleto",
@@ -1573,7 +1573,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Carlos Sainz",
@@ -1584,7 +1584,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Esteban Ocon",
@@ -1595,10 +1595,10 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 14,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -1606,7 +1606,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Charles Leclerc",
@@ -1617,7 +1617,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Andrea Kimi Antonelli",
@@ -1628,7 +1628,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Oliver Bearman",
@@ -1639,7 +1639,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Alexander Albon",
@@ -1650,7 +1650,7 @@
     "dnf": false
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Fernando Alonso",
@@ -1661,10 +1661,10 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 20,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -1672,7 +1672,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Valtteri Bottas",
@@ -1683,7 +1683,7 @@
     "dnf": true
   },
   {
-    "race_name": "EspaÃ±a",
+    "race_name": "España",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Lance Stroll",
@@ -1818,7 +1818,7 @@
     "race_name": "Austria",
     "race_type": "race",
     "pos": 12,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -1917,7 +1917,7 @@
     "race_name": "Austria",
     "race_type": "race",
     "pos": 21,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -1936,7 +1936,7 @@
     "dnf": true
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Charles Leclerc",
@@ -1947,7 +1947,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 2,
     "driver_name": "George Russell",
@@ -1958,7 +1958,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Lewis Hamilton",
@@ -1969,7 +1969,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Lando Norris",
@@ -1980,7 +1980,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Isack Hadjar",
@@ -1991,7 +1991,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Liam Lawson",
@@ -2002,7 +2002,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Arvid Lindblad",
@@ -2013,7 +2013,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Gabriel Bortoleto",
@@ -2024,7 +2024,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Franco Colapinto",
@@ -2035,7 +2035,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Pierre Gasly",
@@ -2046,7 +2046,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Oscar Piastri",
@@ -2057,7 +2057,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Oliver Bearman",
@@ -2068,7 +2068,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Esteban Ocon",
@@ -2079,10 +2079,10 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 14,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -2090,7 +2090,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Andrea Kimi Antonelli",
@@ -2101,7 +2101,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Valtteri Bottas",
@@ -2112,7 +2112,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Carlos Sainz",
@@ -2123,7 +2123,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Fernando Alonso",
@@ -2134,7 +2134,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Lance Stroll",
@@ -2145,7 +2145,7 @@
     "dnf": false
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Max Verstappen",
@@ -2156,7 +2156,7 @@
     "dnf": true
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Alexander Albon",
@@ -2167,10 +2167,10 @@
     "dnf": true
   },
   {
-    "race_name": "Gran BretaÃ±a",
+    "race_name": "Gran Bretaña",
     "race_type": "race",
     "pos": 22,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -2178,7 +2178,7 @@
     "dnf": true
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Andrea Kimi Antonelli",
@@ -2189,7 +2189,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Charles Leclerc",
@@ -2200,7 +2200,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Max Verstappen",
@@ -2211,7 +2211,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Lewis Hamilton",
@@ -2222,7 +2222,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Oscar Piastri",
@@ -2233,7 +2233,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Isack Hadjar",
@@ -2244,7 +2244,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Lando Norris",
@@ -2255,7 +2255,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Gabriel Bortoleto",
@@ -2266,7 +2266,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Arvid Lindblad",
@@ -2277,7 +2277,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Franco Colapinto",
@@ -2288,7 +2288,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Pierre Gasly",
@@ -2299,7 +2299,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Liam Lawson",
@@ -2310,10 +2310,10 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 13,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -2321,7 +2321,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Oliver Bearman",
@@ -2332,7 +2332,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Alexander Albon",
@@ -2343,7 +2343,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Carlos Sainz",
@@ -2354,7 +2354,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Esteban Ocon",
@@ -2365,7 +2365,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Valtteri Bottas",
@@ -2376,7 +2376,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Fernando Alonso",
@@ -2387,7 +2387,7 @@
     "dnf": false
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Lance Stroll",
@@ -2398,10 +2398,10 @@
     "dnf": true
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 21,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -2409,7 +2409,7 @@
     "dnf": true
   },
   {
-    "race_name": "BÃ©lgica",
+    "race_name": "Bélgica",
     "race_type": "race",
     "pos": 22,
     "driver_name": "George Russell",
@@ -2420,7 +2420,7 @@
     "dnf": true
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Lando Norris",
@@ -2431,7 +2431,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Max Verstappen",
@@ -2442,7 +2442,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Andrea Kimi Antonelli",
@@ -2453,7 +2453,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Charles Leclerc",
@@ -2464,7 +2464,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Lewis Hamilton",
@@ -2475,7 +2475,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Isack Hadjar",
@@ -2486,7 +2486,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 7,
     "driver_name": "George Russell",
@@ -2497,7 +2497,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Liam Lawson",
@@ -2508,10 +2508,10 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 9,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 2,
@@ -2519,7 +2519,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Arvid Lindblad",
@@ -2530,7 +2530,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Gabriel Bortoleto",
@@ -2541,7 +2541,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Pierre Gasly",
@@ -2552,7 +2552,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Lance Stroll",
@@ -2563,7 +2563,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Fernando Alonso",
@@ -2574,7 +2574,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Franco Colapinto",
@@ -2585,7 +2585,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Esteban Ocon",
@@ -2596,7 +2596,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Alexander Albon",
@@ -2607,7 +2607,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Carlos Sainz",
@@ -2618,7 +2618,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Oliver Bearman",
@@ -2629,7 +2629,7 @@
     "dnf": false
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Oscar Piastri",
@@ -2640,10 +2640,10 @@
     "dnf": true
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 21,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -2651,7 +2651,7 @@
     "dnf": true
   },
   {
-    "race_name": "HungrÃ­a",
+    "race_name": "Hungría",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Valtteri Bottas",
@@ -2662,7 +2662,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Lando Norris",
@@ -2673,7 +2673,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Andrea Kimi Antonelli",
@@ -2684,7 +2684,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 3,
     "driver_name": "George Russell",
@@ -2695,7 +2695,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Lewis Hamilton",
@@ -2706,7 +2706,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Charles Leclerc",
@@ -2717,7 +2717,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Oscar Piastri",
@@ -2728,7 +2728,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Liam Lawson",
@@ -2739,10 +2739,10 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 8,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 4,
@@ -2750,7 +2750,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Fernando Alonso",
@@ -2761,7 +2761,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Pierre Gasly",
@@ -2772,7 +2772,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Yuki Tsunoda",
@@ -2783,7 +2783,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Arvid Lindblad",
@@ -2794,7 +2794,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Gabriel Bortoleto",
@@ -2805,7 +2805,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 14,
     "driver_name": "Franco Colapinto",
@@ -2816,10 +2816,10 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 15,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -2827,7 +2827,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Carlos Sainz",
@@ -2838,7 +2838,7 @@
     "dnf": false
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Alexander Albon",
@@ -2849,7 +2849,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Valtteri Bottas",
@@ -2860,7 +2860,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Esteban Ocon",
@@ -2871,7 +2871,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Lance Stroll",
@@ -2882,7 +2882,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Oliver Bearman",
@@ -2893,7 +2893,7 @@
     "dnf": true
   },
   {
-    "race_name": "PaÃ­ses Bajos",
+    "race_name": "Países Bajos",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Max Verstappen",
@@ -3028,7 +3028,7 @@
     "race_name": "Italia",
     "race_type": "race",
     "pos": 12,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -3094,7 +3094,7 @@
     "race_name": "Italia",
     "race_type": "race",
     "pos": 18,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -3248,7 +3248,7 @@
     "race_name": "Madrid",
     "race_type": "race",
     "pos": 10,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 1,
@@ -3358,7 +3358,7 @@
     "race_name": "Madrid",
     "race_type": "race",
     "pos": 20,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -3388,7 +3388,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 1,
     "driver_name": "George Russell",
@@ -3399,7 +3399,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Max Verstappen",
@@ -3410,7 +3410,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Isack Hadjar",
@@ -3421,7 +3421,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Charles Leclerc",
@@ -3432,7 +3432,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Andrea Kimi Antonelli",
@@ -3443,7 +3443,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 6,
     "driver_name": "Lewis Hamilton",
@@ -3454,7 +3454,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Arvid Lindblad",
@@ -3465,7 +3465,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Esteban Ocon",
@@ -3476,7 +3476,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Oliver Bearman",
@@ -3487,7 +3487,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Carlos Sainz",
@@ -3498,10 +3498,10 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -3509,7 +3509,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Liam Lawson",
@@ -3520,7 +3520,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Oscar Piastri",
@@ -3531,10 +3531,10 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 14,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -3542,7 +3542,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Gabriel Bortoleto",
@@ -3553,7 +3553,7 @@
     "dnf": false
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 16,
     "driver_name": "Valtteri Bottas",
@@ -3564,7 +3564,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Franco Colapinto",
@@ -3575,7 +3575,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Pierre Gasly",
@@ -3586,7 +3586,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Lando Norris",
@@ -3597,7 +3597,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Alexander Albon",
@@ -3608,7 +3608,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Fernando Alonso",
@@ -3619,7 +3619,7 @@
     "dnf": true
   },
   {
-    "race_name": "AzerbaiyÃ¡n",
+    "race_name": "Azerbaiyán",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Lance Stroll",
@@ -3743,7 +3743,7 @@
     "race_name": "Malaysia",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -3831,7 +3831,7 @@
     "race_name": "Malaysia",
     "race_type": "race",
     "pos": 19,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -3952,7 +3952,7 @@
     "race_name": "Singapur",
     "race_type": "race",
     "pos": 8,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 4,
@@ -4051,7 +4051,7 @@
     "race_name": "Singapur",
     "race_type": "race",
     "pos": 17,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -4227,7 +4227,7 @@
     "race_name": "EE.UU.",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -4315,7 +4315,7 @@
     "race_name": "EE.UU.",
     "race_type": "race",
     "pos": 19,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -4356,7 +4356,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 1,
     "driver_name": "Max Verstappen",
@@ -4367,7 +4367,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 2,
     "driver_name": "Lewis Hamilton",
@@ -4378,7 +4378,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 3,
     "driver_name": "Andrea Kimi Antonelli",
@@ -4389,7 +4389,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 4,
     "driver_name": "Charles Leclerc",
@@ -4400,7 +4400,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 5,
     "driver_name": "Lando Norris",
@@ -4411,7 +4411,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 6,
     "driver_name": "George Russell",
@@ -4422,7 +4422,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 7,
     "driver_name": "Liam Lawson",
@@ -4433,7 +4433,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 8,
     "driver_name": "Gabriel Bortoleto",
@@ -4444,7 +4444,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 9,
     "driver_name": "Isack Hadjar",
@@ -4455,7 +4455,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 10,
     "driver_name": "Ryo Hirakawa",
@@ -4466,7 +4466,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 11,
     "driver_name": "Alexander Albon",
@@ -4477,7 +4477,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 12,
     "driver_name": "Carlos Sainz",
@@ -4488,7 +4488,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 13,
     "driver_name": "Oscar Piastri",
@@ -4499,10 +4499,10 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 14,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -4510,7 +4510,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 15,
     "driver_name": "Franco Colapinto",
@@ -4521,10 +4521,10 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 16,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -4532,7 +4532,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 17,
     "driver_name": "Pierre Gasly",
@@ -4543,7 +4543,7 @@
     "dnf": false
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 18,
     "driver_name": "Arvid Lindblad",
@@ -4554,7 +4554,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 19,
     "driver_name": "Oliver Bearman",
@@ -4565,7 +4565,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 20,
     "driver_name": "Valtteri Bottas",
@@ -4576,7 +4576,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 21,
     "driver_name": "Lance Stroll",
@@ -4587,7 +4587,7 @@
     "dnf": true
   },
   {
-    "race_name": "MÃ©xico",
+    "race_name": "México",
     "race_type": "race",
     "pos": 22,
     "driver_name": "Fernando Alonso",
@@ -4700,7 +4700,7 @@
     "race_name": "Brasil",
     "race_type": "race",
     "pos": 10,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 1,
@@ -4788,7 +4788,7 @@
     "race_name": "Brasil",
     "race_type": "race",
     "pos": 18,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -4953,7 +4953,7 @@
     "race_name": "Las Vegas",
     "race_type": "race",
     "pos": 11,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -5063,7 +5063,7 @@
     "race_name": "Las Vegas",
     "race_type": "race",
     "pos": 21,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -5206,7 +5206,7 @@
     "race_name": "Qatar",
     "race_type": "race",
     "pos": 12,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -5272,7 +5272,7 @@
     "race_name": "Qatar",
     "race_type": "race",
     "pos": 18,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -5448,7 +5448,7 @@
     "race_name": "Abu Dhabi",
     "race_type": "race",
     "pos": 12,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -5525,7 +5525,7 @@
     "race_name": "Abu Dhabi",
     "race_type": "race",
     "pos": 19,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -5767,7 +5767,7 @@
     "race_name": "China",
     "race_type": "sprint",
     "pos": 19,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -5778,7 +5778,7 @@
     "race_name": "China",
     "race_type": "sprint",
     "pos": 20,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -5976,7 +5976,7 @@
     "race_name": "Miami",
     "race_type": "sprint",
     "pos": 16,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -6020,7 +6020,7 @@
     "race_name": "Miami",
     "race_type": "sprint",
     "pos": 20,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -6050,7 +6050,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 1,
     "driver_name": "George Russell",
@@ -6061,7 +6061,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 2,
     "driver_name": "Lando Norris",
@@ -6072,7 +6072,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 3,
     "driver_name": "Andrea Kimi Antonelli",
@@ -6083,7 +6083,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 4,
     "driver_name": "Oscar Piastri",
@@ -6094,7 +6094,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 5,
     "driver_name": "Charles Leclerc",
@@ -6105,7 +6105,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 6,
     "driver_name": "Lewis Hamilton",
@@ -6116,7 +6116,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 7,
     "driver_name": "Max Verstappen",
@@ -6127,7 +6127,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 8,
     "driver_name": "Arvid Lindblad",
@@ -6138,7 +6138,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 9,
     "driver_name": "Franco Colapinto",
@@ -6149,7 +6149,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 10,
     "driver_name": "Carlos Sainz",
@@ -6160,7 +6160,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 11,
     "driver_name": "Liam Lawson",
@@ -6171,7 +6171,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 12,
     "driver_name": "Gabriel Bortoleto",
@@ -6182,7 +6182,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 13,
     "driver_name": "Esteban Ocon",
@@ -6193,10 +6193,10 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 14,
-    "driver_name": "Sergio PÃ©rez",
+    "driver_name": "Sergio Pérez",
     "driver_code": "PER",
     "team": "Cadillac",
     "pts": 0,
@@ -6204,10 +6204,10 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 15,
-    "driver_name": "Nico HÃ¼lkenberg",
+    "driver_name": "Nico Hülkenberg",
     "driver_code": "HUL",
     "team": "Audi",
     "pts": 0,
@@ -6215,7 +6215,7 @@
     "dnf": false
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 16,
     "driver_name": "Lance Stroll",
@@ -6226,7 +6226,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 17,
     "driver_name": "Valtteri Bottas",
@@ -6237,7 +6237,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 18,
     "driver_name": "Oliver Bearman",
@@ -6248,7 +6248,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 19,
     "driver_name": "Alexander Albon",
@@ -6259,7 +6259,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 20,
     "driver_name": "Pierre Gasly",
@@ -6270,7 +6270,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 21,
     "driver_name": "Isack Hadjar",
@@ -6281,7 +6281,7 @@
     "dnf": true
   },
   {
-    "race_name": "CanadÃ¡",
+    "race_name": "Canadá",
     "race_type": "sprint",
     "pos": 22,
     "driver_name": "Fernando Alonso",
