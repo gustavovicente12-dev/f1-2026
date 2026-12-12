@@ -1,5 +1,7 @@
 const express = require('express')
 const router  = express.Router()
+const path    = require('path')
+const fs      = require('fs')
 const {
   fetchDriverStandings,
   fetchConstructorStandings,
@@ -9,8 +11,14 @@ const {
   buildRacePoints,
 } = require('../utils/f1api')
 
+const STATIC = path.join(__dirname, '..', 'data', 'stats-2026.json')
+
 router.get('/', async (req, res) => {
   try {
+    if (fs.existsSync(STATIC)) {
+      return res.json(JSON.parse(fs.readFileSync(STATIC, 'utf8')))
+    }
+
     const [drivers, schedule] = await Promise.all([
       fetchDriverStandings(),
       fetchSchedule(),

@@ -140,7 +140,7 @@ const RACE_LABEL = {
   australia:'AUS', china:'CHN', japan:'JPN', miami:'MIA', canada:'CAN',
   monaco:'MON', spain:'ESP', austria:'AUT', britain:'GBR', belgium:'BEL',
   hungary:'HUN', netherlands:'NDL', italy:'ITA', madrid:'MAD',
-  azerbaijan:'AZE', singapore:'SGP', usa:'USA', mexico:'MEX',
+  azerbaijan:'AZE', malaysia:'MAL', singapore:'SGP', usa:'USA', mexico:'MEX',
   brazil:'BRA', lasvegas:'LAS', qatar:'QAT', abudhabi:'ABU',
   saudi:'SAU', bahrain:'BAH',
 }
